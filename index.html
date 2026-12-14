@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="Vinothini S — B.Sc. Information Technology graduate and aspiring Software Developer. Explore skills, projects and contact details.">
+  <title>Vinothini S | Software Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- EmailJS browser SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Vinothini home">VINO<span>.</span>DEV</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a class="nav-link active" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#experience">Internship</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <a class="nav-cta" href="#contact">Let's Talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR ENTRY-LEVEL OPPORTUNITIES</div>
+          <p class="hero-kicker">Hello, I'm</p>
+          <h1>Vinothini <span class="accent">S.</span></h1>
+          <h2 class="role-line">Aspiring <span id="typingText">Software Developer</span><span class="typing-cursor">|</span></h2>
+          <p class="hero-description">
+            A recent Information Technology graduate who enjoys building useful web applications,
+            learning new technologies and solving problems through code.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore Projects <span>↗</span></a>
+            <a class="button button-secondary" href="Vinothini_S_Resume_final.pdf" download>Download Resume <span>↓</span></a>
+          </div>
+          <div class="social-row">
+            <a href="https://github.com/vinothinisaravanan003-rgb" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+            <a href="https://www.linkedin.com/in/vinothini-s-50aa87415" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
+            <span class="social-divider"></span>
+            <span class="location-label">Namakkal, Tamil Nadu</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="visual-glow"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="profile-card">
+            <div class="profile-top"><span>MY PROFILE</span><span class="profile-dots">● ● ●</span></div>
+            <div class="avatar">V<span>.</span></div>
+            <h3>Vinothini S</h3>
+            <p>Software Developer</p>
+            <div class="profile-divider"></div>
+            <div class="profile-meta"><span>EDUCATION</span><strong>B.Sc. Information Technology</strong></div>
+            <div class="profile-meta"><span>GRADUATION</span><strong>2026</strong></div>
+            <div class="profile-bottom"><span class="mini-dot"></span> Always learning. Always building.</div>
+          </div>
+          <div class="floating-chip chip-code"><span>⌘</span> Clean code</div>
+          <div class="floating-chip chip-web"><span>✳</span> Web development</div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label">A LITTLE INTRODUCTION</p>
+          <h2>About <span class="accent">Me</span></h2>
+          <p class="section-subtitle">A curious learner with an interest in creating practical digital solutions.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy panel reveal">
+            <span class="panel-index">01 / ABOUT</span>
+            <h3>Building my path in <span class="accent">software development.</span></h3>
+            <p>
+              I am Vinothini S from Namakkal, Tamil Nadu. I completed my B.Sc. in Information
+              Technology at Muthayammal College of Arts and Science in 2026.
+            </p>
+            <p>
+              I have foundational knowledge of HTML, CSS, JavaScript, Python and SQL, and I am
+              interested in web application development. I enjoy learning by building projects
+              and continuously improving my technical skills.
+            </p>
+            <a class="text-link" href="#contact">Connect with me <span>↗</span></a>
+          </div>
+          <div class="about-side reveal">
+            <div class="info-card panel">
+              <div class="info-icon">✦</div>
+              <div><span class="card-overline">EDUCATION</span><h3>B.Sc. Information Technology</h3><p>Muthayammal College of Arts and Science</p><span class="card-date">2023 — 2026</span></div>
+            </div>
+            <div class="info-card panel">
+              <div class="info-icon">⌖</div>
+              <div><span class="card-overline">LOCATION</span><h3>Namakkal, Tamil Nadu</h3><p>Open to suitable entry-level IT opportunities.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label">WHAT I WORK WITH</p>
+          <h2>Technical <span class="accent">Skills</span></h2>
+          <p class="section-subtitle">Technologies I have learned and used while practising and developing projects.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card panel reveal"><span class="skill-symbol">&lt;/&gt;</span><h3>HTML</h3><p>Web page structure</p><span class="skill-type">WEB</span></article>
+          <article class="skill-card panel reveal"><span class="skill-symbol">✳</span><h3>CSS</h3><p>Responsive styling</p><span class="skill-type">WEB</span></article>
+          <article class="skill-card panel reveal"><span class="skill-symbol">JS</span><h3>JavaScript</h3><p>Web interactivity</p><span class="skill-type">WEB</span></article>
+          <article class="skill-card panel reveal"><span class="skill-symbol">Py</span><h3>Python</h3><p>Programming fundamentals</p><span class="skill-type">PROGRAMMING</span></article>
+          <article class="skill-card panel reveal"><span class="skill-symbol">DB</span><h3>SQL</h3><p>Database queries</p><span class="skill-type">DATABASE</span></article>
+          <article class="skill-card panel reveal"><span class="skill-symbol">D</span><h3>Django</h3><p>Python web framework</p><span class="skill-type">BACKEND</span></article>
+          <article class="skill-card panel reveal"><span class="skill-symbol">PG</span><h3>PostgreSQL</h3><p>Relational database</p><span class="skill-type">DATABASE</span></article>
+        </div>
+        <p class="skills-note">Skill levels are not displayed as percentages so the portfolio represents knowledge honestly.</p>
+      </div>
+    </section>
+
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label">LEARNING EXPERIENCE</p>
+          <h2>Internship <span class="accent">& Training</span></h2>
+          <p class="section-subtitle">An opportunity to strengthen my programming and AI fundamentals.</p>
+        </div>
+        <div class="timeline panel reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-top"><span class="card-overline">INTERNSHIP</span><span class="timeline-date">Coimbatore</span></div>
+            <h3>Python with Artificial Intelligence</h3>
+            <h4>Accent Techno Software Solutions</h4>
+            <p>
+              Completed internship training combining theoretical learning with practical exercises
+              in Python and foundational Artificial Intelligence concepts.
+            </p>
+            <ul class="experience-list">
+              <li>Studied introductory concepts in Machine Learning, NLP and neural networks.</li>
+              <li>Practised Python-based data handling and basic data preprocessing tasks.</li>
+              <li>Gained introductory exposure to AI workflows and data preparation for model training.</li>
+            </ul>
+            <div class="tag-row"><span>Python</span><span>AI Fundamentals</span><span>Data Preprocessing</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label">SELECTED WORK</p>
+          <h2>Featured <span class="accent">Projects</span></h2>
+          <p class="section-subtitle">Practical applications that helped me apply and strengthen my development skills.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card panel reveal">
+            <div class="project-top"><span class="project-number">PROJECT / 01</span><span class="project-icon">⌂</span></div>
+            <h3>Electricity Usage Analyzer</h3>
+            <p>A web application for recording appliance usage, calculating electricity consumption and reviewing monthly usage information.</p>
+            <ul class="project-features"><li>Calculates daily energy consumption from appliance power and usage hours.</li><li>Tracks monthly usage and provides a usage prediction feature.</li><li>Includes user-focused records and dashboard views.</li></ul>
+            <div class="tag-row"><span>Python</span><span>Django</span><span>PostgreSQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <a class="project-link" href="https://github.com/vinothinisaravanan003-rgb/electricity-test-123" target="_blank" rel="noopener noreferrer">View source code <span>↗</span></a>
+          </article>
+
+          <article class="project-card panel reveal">
+            <div class="project-top"><span class="project-number">PROJECT / 02</span><span class="project-icon">▦</span></div>
+            <h3>Smart Lab Booking Management System</h3>
+            <p>A Python-based application to help users check laboratory slot availability and manage lab reservations.</p>
+            <ul class="project-features"><li>Provides user login and registration functionality.</li><li>Allows users to check laboratory slot availability.</li><li>Supports booking creation and cancellation.</li></ul>
+            <div class="tag-row"><span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>MySQL</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section strengths-section" id="strengths">
+      <div class="container strengths-wrap panel reveal">
+        <div><p class="section-label">HOW I WORK</p><h2>Beyond the <span class="accent">code.</span></h2><p class="strengths-copy">I value steady learning, clear communication and working together to solve problems.</p></div>
+        <div class="strength-list"><span>↗ Willingness to learn</span><span>↗ Teamwork</span><span>↗ Active listening</span><span>↗ Time management</span><span>↗ Adaptability</span></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-label">GET IN TOUCH</p>
+          <h2>Let's start a <span class="accent">conversation.</span></h2>
+          <p class="section-subtitle">Interested in an opportunity or want to connect? Send me a message.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-copy panel reveal">
+            <span class="panel-index">CONTACT DETAILS</span>
+            <h3>I'm happy to <span class="accent">connect.</span></h3>
+            <p>I'm looking forward to learning, contributing and growing as a software developer.</p>
+            <a class="contact-detail" href="mailto:vinothinisivagami003@gmail.com"><span>✉</span><span><small>EMAIL</small>vinothinisivagami003@gmail.com</span></a>
+            <div class="contact-detail"><span>⌖</span><span><small>LOCATION</small>Namakkal, Tamil Nadu, India</span></div>
+            <div class="contact-socials"><a href="https://github.com/vinothinisaravanan003-rgb" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/vinothini-s-50aa87415" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
+          </div>
+
+          <form class="contact-form panel reveal" id="contactForm">
+            <div class="form-heading"><h3>Send a message</h3><span>I'll get back to you.</span></div>
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" autocomplete="name" required>
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" autocomplete="email" required>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+            <button class="button button-primary submit-button" type="submit" id="sendBtn">Send Message <span>↗</span></button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><a class="brand" href="#home">VINO<span>.</span>DEV</a><p>Designed & built by Vinothini S · © <span id="year"></span></p><a href="#home" class="back-top">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>
